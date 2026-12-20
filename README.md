@@ -140,13 +140,31 @@ Proyecto de Internet de las Cosas (IoT) enfocado en desarrollar un alimentador a
 **Tecnologías:** IoT, electrónica y programación.
 
 
+
 ## 🏅 Certificaciones e insignias
 
 <p align="center">
-  <a href="https://www.credly.com/badges/b0b0848f-ce2b-4ea4-ae85-84e155de9fcb/public_url" target="_blank">
-    <img src="https://img.shields.io/badge/Credly-Ver%20insignia-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Ver insignia en Credly"/>
+  <a href="https://www.credly.com/badges/b0b0848f-ce2b-4ea4-ae85-84e155de9fcb/public_url">
+    <img src="https://images.credly.com/images/6ff76b93-852c-4f9e-a73a-fc10424a1007/blob"
+         width="180"
+         alt="AWS Academy Graduate - Microservices and CI/CD Pipeline Builder">
   </a>
 </p>
+
+<h3 align="center">
+  AWS Academy Graduate
+</h3>
+
+<p align="center">
+  <b>Microservices and CI/CD Pipeline Builder</b>
+</p>
+
+<p align="center">
+  <a href="https://www.credly.com/badges/b0b0848f-ce2b-4ea4-ae85-84e155de9fcb/public_url">
+    <img src="https://img.shields.io/badge/Credly-Ver%20credencial-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Ver credencial"/>
+  </a>
+</p>
+
 
 ## 📊 Estadísticas de GitHub
 
