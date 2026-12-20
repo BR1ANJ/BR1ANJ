@@ -139,26 +139,14 @@ Proyecto de Internet de las Cosas (IoT) enfocado en desarrollar un alimentador a
 
 **Tecnologías:** IoT, electrónica y programación.
 
-### 🌿 Yulum
 
-<p>
-  <img src="https://img.shields.io/badge/Proyecto-Videojuego-00D9FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Estilo-Pixel%20Art-6C63FF?style=flat-square" />
+## 🏅 Certificaciones e insignias
+
+<p align="center">
+  <a href="https://www.credly.com/badges/b0b0848f-ce2b-4ea4-ae85-84e155de9fcb/public_url" target="_blank">
+    <img src="https://img.shields.io/badge/Credly-Ver%20insignia-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Ver insignia en Credly"/>
+  </a>
 </p>
-
-Videojuego 2D con ambientación de inspiración mesoamericana, exploración de junglas, ruinas antiguas, personajes y elementos místicos.
-
-**Características principales:**
-
-- 🌴 Exploración de escenarios.
-- 🗿 Ambientación inspirada en culturas mesoamericanas.
-- ⚔️ Personajes y enemigos.
-- 🎮 Mecánicas de videojuego 2D.
-- ✨ Elementos visuales Pixel Art.
-
-**Tecnologías:** Unity, C# y Pixel Art.
-
----
 
 ## 📊 Estadísticas de GitHub
 
