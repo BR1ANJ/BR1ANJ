@@ -143,27 +143,19 @@ Proyecto de Internet de las Cosas (IoT) enfocado en desarrollar un alimentador a
 
 ## 🏅 Certificaciones e insignias
 
-<p align="center">
-  <a href="https://www.credly.com/badges/b0b0848f-ce2b-4ea4-ae85-84e155de9fcb/public_url">
-    <img src="https://images.credly.com/images/6ff76b93-852c-4f9e-a73a-fc10424a1007/blob"
-         width="180"
-         alt="AWS Academy Graduate - Microservices and CI/CD Pipeline Builder">
-  </a>
-</p>
+<table align="center">
+<tr>
+<td align="center">
+<strong>Microservices and CI/CD Pipeline Builder</strong><br><br>
+<img src="https://images.credly.com/images/6ff76b93-852c-4f9e-a73a-fc10424a1007/blob" width="150" alt="Microservices and CI/CD Pipeline Builder">
+</td>
+<td align="center">
+<strong>Machine Learning Foundations</strong><br><br>
+<img src="https://images.credly.com/images/727c2754-d727-4e27-a1aa-3de2425ce239/blob" width="150" alt="Machine Learning Foundations">
+</td>
+</tr>
+</table>
 
-<h3 align="center">
-  AWS Academy Graduate
-</h3>
-
-<p align="center">
-  <b>Microservices and CI/CD Pipeline Builder</b>
-</p>
-
-<p align="center">
-  <a href="https://www.credly.com/badges/b0b0848f-ce2b-4ea4-ae85-84e155de9fcb/public_url">
-    <img src="https://img.shields.io/badge/Credly-Ver%20credencial-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Ver credencial"/>
-  </a>
-</p>
 
 
 ## 📊 Estadísticas de GitHub
